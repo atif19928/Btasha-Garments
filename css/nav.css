@@ -322,7 +322,7 @@ body {
 .hero-model img {
     width: 100%;
     height: 100%;
-    object-fit: contain;
+    object-fit: cover;
     display: block;
     transition: 0.5s ease;
 }
@@ -2984,6 +2984,8 @@ footer p { font-size: 14px; letter-spacing: 1px; }
     .hero-banner-right { flex: 0 0 50%; width: auto; height: 400px; justify-content: center; }
     .hero-model-male { width: 150px; height: 260px; transform: translateX(15px); }
     .hero-model-female { width: 170px; height: 300px; }
+    .hero-model img { object-fit: contain; object-position: center top; }
+    .hero-model-single img { object-fit: contain; object-position: center top; }
     .hero-discount-badge { top: 20px; right: 20px; width: 85px; height: 85px; }
     .hero-discount-badge::before { width: 98px; height: 98px; }
     .hero-discount-text { font-size: 10px; }
@@ -3035,19 +3037,53 @@ footer p { font-size: 14px; letter-spacing: 1px; }
     .promo-banner p { font-size: 13px; }
     .about-stats .stat-grid { grid-template-columns: 1fr 1fr; }
     .about-stats .stat-grid .stat h3 { font-size: 32px; }
-    .hero-banner-slide .hero-banner-inner { flex-direction: row; padding: 30px 20px; min-height: 360px; gap: 15px; }
-    .hero-banner-left { flex: 0 0 42%; }
-    .hero-banner-right { flex: 0 0 52%; height: 320px; }
+    /* HERO — switch to stacked column layout on phones so text & images never overlap */
+    .hero-banner { min-height: auto; }
+    .hero-banner-slide .hero-banner-inner {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        padding: 25px 18px 15px;
+        min-height: auto;
+        gap: 6px;
+    }
+    .hero-banner-left {
+        flex: 0 0 auto;
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+    }
+    .hero-banner-tag { padding-left: 0; }
+    .hero-banner-tag::before { display: none; }
     .hero-banner-title { font-size: 30px; letter-spacing: -1px; }
-    .hero-banner-sub { font-size: 10px; letter-spacing: 2px; }
-    .hero-banner-btn { padding: 10px 22px; font-size: 10px; letter-spacing: 1px; }
-    .hero-model-male { width: 100px; height: 180px; }
-    .hero-model-female { width: 115px; height: 200px; }
-    .hero-discount-badge { width: 70px; height: 70px; top: 15px; right: 15px; }
+    .hero-banner-sub { font-size: 11px; letter-spacing: 2px; }
+    .hero-banner-btn { padding: 11px 24px; font-size: 11px; letter-spacing: 1px; margin-top: 8px; }
+    .hero-banner-right {
+        flex: 0 0 auto;
+        width: 100%;
+        height: 300px;
+        margin-top: 10px;
+        align-items: flex-end;
+        justify-content: center;
+        overflow: hidden;
+    }
+    .hero-model-male { width: 120px; height: 265px; transform: translateX(10px); }
+    .hero-model-female { width: 140px; height: 290px; }
+    .hero-model-single { width: 200px; height: 290px; }
+    .hero-model img { object-fit: contain; object-position: center bottom; }
+    .hero-discount-badge { width: 70px; height: 70px; top: 12px; right: 12px; }
     .hero-discount-badge::before { width: 82px; height: 82px; }
     .hero-discount-text { font-size: 9px; }
     .hero-discount-text br:nth-child(2) { font-size: 14px; }
-    .hero-banner-arrow { width: 32px; height: 32px; font-size: 12px; }
+    .hero-banner-arrow { width: 34px; height: 34px; font-size: 12px; top: 42%; }
+    .hero-banner-prev { left: 8px; }
+    .hero-banner-next { right: 8px; }
+    .inter-banner { flex-direction: column; text-align: center; padding: 25px 18px; gap: 16px; }
+    .inter-banner .inter-img img { width: 100%; max-width: 280px; height: auto; object-fit: contain; }
+    .inter-banner .inter-icon { display: none; }
+    .shop-banner { flex-direction: column; text-align: center; padding: 30px 20px; gap: 16px; }
+    .shop-banner .banner-img img { width: 100%; max-width: 300px; height: auto; object-fit: contain; }
     .product-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .category-section .product-grid { grid-template-columns: repeat(2, 1fr); gap: 12px; }
     .product-card .img-wrap { height: 160px; }
@@ -3060,4 +3096,6 @@ footer p { font-size: 14px; letter-spacing: 1px; }
     .luxury-card-body h3 { font-size: 18px; }
     .luxury-card-body p { font-size: 12px; margin-bottom: 14px; }
     .luxury-card-cta span { padding: 8px 20px; font-size: 11px; }
+    html, body { overflow-x: hidden; }
+    .promo-banner p { white-space: nowrap; }
 }
