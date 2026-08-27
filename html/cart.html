@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shopping Cart - Trend Wear</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="../css/nav.css">
+</head>
+<body>
+
+    <div class="page-loader" id="pageLoader"><div class="page-loader-spinner"></div></div>
+
+    <!-- ===== SPLASH SCREEN ===== -->
+    <div class="splash hidden" id="splash">
+        <div class="splash-float-icons">
+            <i class="fa-solid fa-shirt splash-float sf-1"></i>
+            <i class="fa-solid fa-bag-shopping splash-float sf-2"></i>
+            <i class="fa-solid fa-gem splash-float sf-3"></i>
+            <i class="fa-solid fa-crown splash-float sf-4"></i>
+            <i class="fa-solid fa-star splash-float sf-5"></i>
+            <i class="fa-solid fa-heart splash-float sf-6"></i>
+            <i class="fa-solid fa-shoe-prints splash-float sf-7"></i>
+            <i class="fa-solid fa-wand-magic-sparkles splash-float sf-8"></i>
+        </div>
+        <img class="splash-logo" src="../btasha.png" alt="Trend Wear Logo">
+        <h1 class="splash-title">Trend <span>Wear</span></h1>
+        <p class="splash-subtitle">Premium Collection</p>
+        <div class="splash-loader"></div>
+    </div>
+
+    <!-- ===== FLOATING ICONS ===== -->
+    <div class="floating-icons-global">
+        <i class="fa-solid fa-shirt float-icon fi-1"></i>
+        <i class="fa-solid fa-bag-shopping float-icon fi-2"></i>
+        <i class="fa-solid fa-shoe-prints float-icon fi-3"></i>
+        <i class="fa-solid fa-gem float-icon fi-4"></i>
+        <i class="fa-solid fa-crown float-icon fi-5"></i>
+        <i class="fa-solid fa-star float-icon fi-6"></i>
+        <i class="fa-solid fa-heart float-icon fi-7"></i>
+        <i class="fa-solid fa-wand-magic-sparkles float-icon fi-8"></i>
+        <i class="fa-solid fa-clock float-icon fi-9"></i>
+        <i class="fa-solid fa-hat-cowboy float-icon fi-10"></i>
+        <i class="fa-solid fa-sun float-icon fi-11"></i>
+        <i class="fa-solid fa-moon float-icon fi-12"></i>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="nav">
+        <a href="../nav.html"><img src="../btasha.png" class="logo" alt="Trend Wear"></a>
+        <ul class="navbar-nav" id="navbar-nav">
+            <li class="nav-item"><a href="../nav.html">HOME</a></li>
+            <li class="nav-item"><a href="shop.html">SHOP</a></li>
+            <li class="nav-item"><a href="blog.html">BLOG</a></li>
+            <li class="nav-item"><a href="about.html">ABOUT</a></li>
+            <li class="nav-item"><a href="contact.html">CONTACT</a></li>
+        </ul>
+        <div style="display:flex;align-items:center;">
+            <ul class="icons">
+                <li class="icon-item"><a href="login.html"><i class="fa-regular fa-user"></i></a></li>
+                <li class="icon-item cart-icon-wrap"><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a><span class="cart-badge" id="cartBadge">0</span></li>
+            </ul>
+            <button class="menu-btn" id="menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- ===== PAGE HERO ===== -->
+    <section class="page-hero">
+        <h1>Shopping <span>Cart</span></h1>
+        <p>Review and manage your items before checkout</p>
+    </section>
+
+    <!-- ===== CART SECTION ===== -->
+    <section class="cart-page">
+        <div class="container">
+            <div class="cart-content">
+                <!-- Cart Items (loaded dynamically from localStorage) -->
+                <div class="cart-items" id="cartItems"></div>
+
+                <!-- Summary -->
+                <div class="cart-summary" id="cartSummary">
+                    <h4>Order Summary</h4>
+                    <div class="summary-row"><span>Subtotal</span><span id="subtotal">$0.00</span></div>
+                    <div class="summary-row"><span>Shipping</span><span id="shippingCost">$0.00</span></div>
+                    <div class="summary-row"><span>Tax</span><span id="taxAmount">$0.00</span></div>
+                    <div class="summary-row total"><span>Total</span><span id="total">$0.00</span></div>
+                    <div class="promo-input">
+                        <input type="text" placeholder="Promo code" id="promoInput">
+                        <button id="promoBtn">Apply</button>
+                    </div>
+                    <button class="checkout-btn"><i class="fa-solid fa-lock"></i>&nbsp; Proceed to Checkout</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="socials">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+        <p>&copy; 2026 Trend Wear. All rights reserved.</p>
+    </footer>
+
+    <script src="../js/splash.js"></script>
+    <script src="../js/cart.js"></script>
+</body>
+</html>

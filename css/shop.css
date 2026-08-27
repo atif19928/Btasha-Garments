@@ -1,0 +1,39 @@
+.filter-bar {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-bottom: 40px;
+}
+.filter-bar .filter-btn {
+    padding: 10px 28px;
+    border: 2px solid #e5e7eb;
+    border-radius: 50px;
+    background: transparent;
+    font-weight: 600;
+    font-size: 14px;
+    color: var(--primary);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.filter-bar .filter-btn.active, .filter-bar .filter-btn:hover {
+    background: var(--accent);
+    border-color: var(--accent);
+    color: #fff;
+}
+.shop-grid { padding: 60px 0; }
+.shop-more {
+    text-align: center;
+    margin-top: 40px;
+}
+.shop-more button {
+    padding: 14px 45px;
+    background: transparent;
+    border: 2px solid var(--primary);
+    border-radius: 50px;
+    font-weight: 700;
+    color: var(--primary);
+    cursor: pointer;
+    transition: 0.3s ease;
+}
+.shop-more button:hover { background: var(--primary); color: #fff; }

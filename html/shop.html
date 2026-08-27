@@ -1,0 +1,725 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop - Trend Wear</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@300;400;600;700;800;900&family=Playfair+Display:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="../css/nav.css?v=3">
+    <link rel="stylesheet" href="../css/shop.css?v=2">
+</head>
+<body>
+
+    <div class="page-loader" id="pageLoader"><div class="page-loader-spinner"></div></div>
+
+    <!-- ===== SPLASH SCREEN ===== -->
+    <div class="splash hidden" id="splash">
+        <div class="splash-float-icons">
+            <i class="fa-solid fa-shirt splash-float sf-1"></i>
+            <i class="fa-solid fa-bag-shopping splash-float sf-2"></i>
+            <i class="fa-solid fa-gem splash-float sf-3"></i>
+            <i class="fa-solid fa-crown splash-float sf-4"></i>
+            <i class="fa-solid fa-star splash-float sf-5"></i>
+            <i class="fa-solid fa-heart splash-float sf-6"></i>
+            <i class="fa-solid fa-shoe-prints splash-float sf-7"></i>
+            <i class="fa-solid fa-wand-magic-sparkles splash-float sf-8"></i>
+        </div>
+        <img class="splash-logo" src="../btasha.png" alt="Trend Wear Logo">
+        <h1 class="splash-title">Trend <span>Wear</span></h1>
+        <p class="splash-subtitle">Premium Collection</p>
+        <div class="splash-loader"></div>
+    </div>
+
+    <!-- ===== FLOATING ICONS ===== -->
+    <div class="floating-icons-global">
+        <i class="fa-solid fa-shirt float-icon fi-1"></i>
+        <i class="fa-solid fa-bag-shopping float-icon fi-2"></i>
+        <i class="fa-solid fa-shoe-prints float-icon fi-3"></i>
+        <i class="fa-solid fa-gem float-icon fi-4"></i>
+        <i class="fa-solid fa-crown float-icon fi-5"></i>
+        <i class="fa-solid fa-star float-icon fi-6"></i>
+        <i class="fa-solid fa-heart float-icon fi-7"></i>
+        <i class="fa-solid fa-wand-magic-sparkles float-icon fi-8"></i>
+        <i class="fa-solid fa-clock float-icon fi-9"></i>
+        <i class="fa-solid fa-hat-cowboy float-icon fi-10"></i>
+        <i class="fa-solid fa-sun float-icon fi-11"></i>
+        <i class="fa-solid fa-moon float-icon fi-12"></i>
+    </div>
+
+    <nav class="nav">
+        <a href="../nav.html"><img src="../btasha.png" class="logo" alt="Trend Wear"></a>
+        <ul class="navbar-nav" id="navbar-nav">
+            <li class="nav-item"><a href="../nav.html">HOME</a></li>
+            <li class="nav-item active"><a href="shop.html">SHOP</a></li>
+            <li class="nav-item"><a href="blog.html">BLOG</a></li>
+            <li class="nav-item"><a href="about.html">ABOUT</a></li>
+            <li class="nav-item"><a href="contact.html">CONTACT</a></li>
+        </ul>
+        <div style="display:flex;align-items:center;">
+            <ul class="icons">
+                <li class="icon-item"><a href="login.html"><i class="fa-regular fa-user"></i></a></li>
+                <li class="icon-item cart-icon-wrap"><a href="cart.html"><i class="fa-solid fa-bag-shopping"></i></a><span class="cart-badge" id="cartBadge">0</span></li>
+            </ul>
+            <button class="menu-btn" id="menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <section class="page-hero">
+        <h1>Our <span>Collection</span></h1>
+        <p>Browse through our latest arrivals and bestsellers</p>
+    </section>
+
+    <section class="shop-grid">
+        <div class="container">
+            <div class="filter-bar reveal">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="women">Women</button>
+                <button class="filter-btn" data-filter="men">Men</button>
+                <button class="filter-btn" data-filter="kids">Kids</button>
+                <button class="filter-btn" data-filter="accessories">Accessories</button>
+            </div>
+
+            <!-- ===== WOMEN SECTION (12 items) ===== -->
+            <div class="shop-section" id="women" data-category="women">
+                <h3 class="shop-section-title"><i class="fa-solid fa-person-dress" style="color:var(--accent);margin-right:8px;"></i><span>Women's</span> Collection</h3>
+                <div class="product-grid">
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><div class="badge">Sale</div><img src="../images/women/Blush Pink Tulip Floral Dress 🌷✨.jpeg" alt="Blush Pink Floral Dress"></div>
+                        <div class="body">
+                            <div class="category">Women</div>
+                            <h5>Blush Pink Floral Dress</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(65)</span></div>
+                            <div class="price">$54.99 <del>$84.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">XS</button><button class="size-btn active">S</button><button class="size-btn">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-2">
+                        <div class="img-wrap"><img src="../images/women/Elegant Black Floral Midi Dress with Long Sleeves & Tie Waist – Timeless Feminine Style.jpeg" alt="Black Midi Dress"></div>
+                        <div class="body">
+                            <div class="category">Women</div>
+                            <h5>Elegant Black Midi Dress</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(44)</span></div>
+                            <div class="price">$69.99 <del>$99.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">XS</button><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-3">
+                        <div class="img-wrap"><img src="../images/women/Chocolate Brown Turtleneck & Floral Maxi Skirt _ Aesthetic Modest Outfit ✨🍂.jpeg" alt="Chocolate Brown Set"></div>
+                        <div class="body">
+                            <div class="category">Women</div>
+                            <h5>Chocolate Brown Outfit</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(52)</span></div>
+                            <div class="price">$74.99 <del>$109.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-4">
+                        <div class="img-wrap"><img src="../images/women/Elegant Floral Dress 💕 Relaxed Fit Maxi Dress for Women.jpeg" alt="Floral Maxi Dress"></div>
+                        <div class="body">
+                            <div class="category">Women</div>
+                            <h5>Floral Maxi Dress</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(78)</span></div>
+                            <div class="price">$59.99 <del>$89.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">XS</button><button class="size-btn active">S</button><button class="size-btn">M</button><button class="size-btn">L</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><img src="../images/women/INAWLY Women's Casual Cartoon Bear Print Round Neck Short Sleeve T-Shirt.jpeg" alt="Bear Print Tee"></div>
+                        <div class="body">
+                            <div class="category">Women</div>
+                            <h5>Cartoon Bear Print Tee</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(38)</span></div>
+                            <div class="price">$24.99 <del>$39.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">XS</button><button class="size-btn active">S</button><button class="size-btn">M</button><button class="size-btn">L</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-2">
+                        <div class="img-wrap"><div class="badge new">New</div><img src="../images/women/download (46).jpeg" alt="Summer Floral Top"></div>
+                        <div class="body">
+                            <div class="category">Women</div>
+                            <h5>Summer Floral Top</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(56)</span></div>
+                            <div class="price">$34.99 <del>$54.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">XS</button><button class="size-btn active">S</button><button class="size-btn">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-3">
+                        <div class="img-wrap"><img src="../images/women/download (47).jpeg" alt="Trendy Casual Dress"></div>
+                        <div class="body">
+                            <div class="category">Women</div>
+                            <h5>Trendy Casual Dress</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(41)</span></div>
+                            <div class="price">$39.99 <del>$64.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">XS</button><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-4">
+                        <div class="img-wrap"><div class="badge">Sale</div><img src="../images/women/download (48).jpeg" alt="Elegant Evening Gown"></div>
+                        <div class="body">
+                            <div class="category">Women</div>
+                            <h5>Elegant Evening Gown</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(62)</span></div>
+                            <div class="price">$89.99 <del>$139.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">XS</button><button class="size-btn active">S</button><button class="size-btn">M</button><button class="size-btn">L</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><img src="../images/women/download (54).jpeg" alt="Bohemian Maxi Dress"></div>
+                        <div class="body">
+                            <div class="category">Women</div>
+                            <h5>Bohemian Maxi Dress</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(35)</span></div>
+                            <div class="price">$44.99 <del>$69.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">XS</button><button class="size-btn active">S</button><button class="size-btn">M</button><button class="size-btn">L</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-2">
+                        <div class="img-wrap"><img src="../images/women/download (56).jpeg" alt="Classic White Blouse"></div>
+                        <div class="body">
+                            <div class="category">Women</div>
+                            <h5>Classic White Blouse</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(71)</span></div>
+                            <div class="price">$29.99 <del>$49.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">XS</button><button class="size-btn active">S</button><button class="size-btn">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-3">
+                        <div class="img-wrap"><div class="badge new">New</div><img src="../images/women/download (57).jpeg" alt="Casual Wrap Dress"></div>
+                        <div class="body">
+                            <div class="category">Women</div>
+                            <h5>Casual Wrap Dress</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(29)</span></div>
+                            <div class="price">$42.99 <del>$64.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">XS</button><button class="size-btn active">S</button><button class="size-btn">M</button><button class="size-btn">L</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-4">
+                        <div class="img-wrap"><img src="../images/women/download (58).jpeg" alt="Pastel Summer Set"></div>
+                        <div class="body">
+                            <div class="category">Women</div>
+                            <h5>Pastel Summer Set</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(48)</span></div>
+                            <div class="price">$52.99 <del>$79.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">XS</button><button class="size-btn active">S</button><button class="size-btn">M</button><button class="size-btn">L</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== INTER BANNER 1 ===== -->
+            <div class="inter-banner new-banner reveal">
+                <div class="inter-text">
+                    <h4>New Arrivals Just Dropped!</h4>
+                    <p>Fresh styles every week. Be the first to wear the latest trends.</p>
+                </div>
+                <div class="inter-icon"><i class="fa-solid fa-fire"></i></div>
+            </div>
+
+            <!-- ===== MEN SECTION (13 items) ===== -->
+            <div class="shop-section" id="men" data-category="men">
+                <h3 class="shop-section-title"><i class="fa-solid fa-vest" style="color:#3b82f6;margin-right:8px;"></i><span>Men's</span> Collection</h3>
+                <div class="product-grid">
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><div class="badge new">New</div><img src="../images/men/Street smart vibes 🖤 _ casual men outfit inspo _ minimal aesthetic look _ summer street style ☀️ _.jpeg" alt="Street Smart"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>Street Smart Outfit</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(73)</span></div>
+                            <div class="price">$64.99 <del>$94.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn">M</button><button class="size-btn active">L</button><button class="size-btn">XL</button><button class="size-btn">XXL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-2">
+                        <div class="img-wrap"><img src="../images/men/Stylish Men's Purple Casual Shirt – Trendy Fashion Look for Men mens purple shirt, casual shirt.jpeg" alt="Purple Shirt"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>Purple Casual Shirt</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(42)</span></div>
+                            <div class="price">$49.99 <del>$79.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-3">
+                        <div class="img-wrap"><img src="../images/men/Koszulka męska z bawełny – Nico - Lila _ 3XL.jpeg" alt="Cotton Tee"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>Cotton Casual Tee</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(38)</span></div>
+                            <div class="price">$29.99 <del>$49.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">M</button><button class="size-btn active">L</button><button class="size-btn">XL</button><button class="size-btn">XXL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-4">
+                        <div class="img-wrap"><img src="../images/men/SZ Lifestyles™ _ No Limits__.jpeg" alt="Lifestyle Tee"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>SZ Lifestyle Tee</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(41)</span></div>
+                            <div class="price">$24.99 <del>$39.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><img src="../images/men/download (43).jpeg" alt="Classic Urban Shirt"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>Classic Urban Shirt</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(45)</span></div>
+                            <div class="price">$44.99 <del>$69.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-2">
+                        <div class="img-wrap"><div class="badge">Sale</div><img src="../images/men/download (44).jpeg" alt="Urban Fashion Set"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>Urban Fashion Set</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(55)</span></div>
+                            <div class="price">$54.99 <del>$84.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-3">
+                        <div class="img-wrap"><img src="../images/men/download (45).jpeg" alt="Casual Street Style"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>Casual Street Style</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(50)</span></div>
+                            <div class="price">$47.99 <del>$74.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-4">
+                        <div class="img-wrap"><img src="../images/men/download (49).jpeg" alt="Modern Outfit Set"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>Modern Outfit Set</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(29)</span></div>
+                            <div class="price">$59.99 <del>$89.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><div class="badge new">New</div><img src="../images/men/download (55).jpeg" alt="Premium Denim Jacket"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>Premium Denim Jacket</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(61)</span></div>
+                            <div class="price">$69.99 <del>$109.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button><button class="size-btn">XL</button><button class="size-btn">XXL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-2">
+                        <div class="img-wrap"><img src="../images/men/download (59).jpeg" alt="Classic Polo Shirt"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>Classic Polo Shirt</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(37)</span></div>
+                            <div class="price">$34.99 <del>$54.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-3">
+                        <div class="img-wrap"><img src="../images/men/Facebook.jpeg" alt="Formal Business Shirt"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>Formal Business Shirt</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(58)</span></div>
+                            <div class="price">$42.99 <del>$64.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-4">
+                        <div class="img-wrap"><img src="../images/men/Temu_ Shop like a Billionaire.jpeg" alt="Budget Streetwear Set"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>Budget Streetwear Set</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(33)</span></div>
+                            <div class="price">$19.99 <del>$34.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><img src="../images/men/Women's & Men's Clothing, Shop Online Fashion.jpeg" alt="Unisex Fashion Collection"></div>
+                        <div class="body">
+                            <div class="category">Men</div>
+                            <h5>Unisex Fashion Collection</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(47)</span></div>
+                            <div class="price">$37.99 <del>$59.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">S</button><button class="size-btn active">M</button><button class="size-btn">L</button><button class="size-btn">XL</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== INTER BANNER 2 ===== -->
+            <div class="inter-banner style-banner reveal">
+                <div class="inter-text">
+                    <h4>Style Tip of the Day</h4>
+                    <p>Mix textures and layers for a bold statement look. Pair with accessories!</p>
+                </div>
+                <div class="inter-icon"><i class="fa-solid fa-lightbulb"></i></div>
+            </div>
+
+            <!-- ===== KIDS SECTION (8 items) ===== -->
+            <div class="shop-section" id="kids" data-category="kids">
+                <h3 class="shop-section-title"><i class="fa-solid fa-child-reaching" style="color:#a855f7;margin-right:8px;"></i><span>Kids'</span> Collection</h3>
+                <div class="product-grid">
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><div class="badge new">New</div><img src="../images/kid/Little Gentleman Summer Style 🕶️.jpeg" alt="Little Gentleman"></div>
+                        <div class="body">
+                            <div class="category">Kids</div>
+                            <h5>Little Gentleman Set</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(89)</span></div>
+                            <div class="price">$29.99 <del>$49.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">2-3Y</button><button class="size-btn active">4-5Y</button><button class="size-btn">6-7Y</button><button class="size-btn">8-9Y</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-2">
+                        <div class="img-wrap"><img src="../images/kid/$4_05 SHEIN Baby &amp; Toddler Boys' Casual Logo Tee &amp; Shorts Set.jpeg" alt="Toddler Set"></div>
+                        <div class="body">
+                            <div class="category">Kids</div>
+                            <h5>Casual Logo Tee Set</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(45)</span></div>
+                            <div class="price">$22.99 <del>$39.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">1-2Y</button><button class="size-btn active">2-3Y</button><button class="size-btn">3-4Y</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-3">
+                        <div class="img-wrap"><img src="../images/kid/summer design.jpeg" alt="Summer Design"></div>
+                        <div class="body">
+                            <div class="category">Kids</div>
+                            <h5>Summer Design Outfit</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(57)</span></div>
+                            <div class="price">$19.99 <del>$34.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">2-3Y</button><button class="size-btn">4-5Y</button><button class="size-btn active">6-7Y</button><button class="size-btn">8-9Y</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-4">
+                        <div class="img-wrap"><img src="../images/kid/outfit.jpeg" alt="Kids Play Outfit"></div>
+                        <div class="body">
+                            <div class="category">Kids</div>
+                            <h5>Kids Play Outfit</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(36)</span></div>
+                            <div class="price">$24.99 <del>$39.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">2-3Y</button><button class="size-btn active">4-5Y</button><button class="size-btn">6-7Y</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><div class="badge new">New</div><img src="../images/kid/download (60).jpeg" alt="Kids Casual Set"></div>
+                        <div class="body">
+                            <div class="category">Kids</div>
+                            <h5>Kids Casual Set</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(31)</span></div>
+                            <div class="price">$34.99 <del>$54.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">2-3Y</button><button class="size-btn active">4-5Y</button><button class="size-btn">6-7Y</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-2">
+                        <div class="img-wrap"><img src="../images/kid/download (61).jpeg" alt="Kids Summer Outfit"></div>
+                        <div class="body">
+                            <div class="category">Kids</div>
+                            <h5>Kids Summer Outfit</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(44)</span></div>
+                            <div class="price">$27.99 <del>$44.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">3-4Y</button><button class="size-btn active">5-6Y</button><button class="size-btn">7-8Y</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-3">
+                        <div class="img-wrap"><img src="../images/kid/download (62).jpeg" alt="Kids Party Wear"></div>
+                        <div class="body">
+                            <div class="category">Kids</div>
+                            <h5>Kids Party Wear</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(33)</span></div>
+                            <div class="price">$32.99 <del>$49.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">2-3Y</button><button class="size-btn active">4-5Y</button><button class="size-btn">6-7Y</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-4">
+                        <div class="img-wrap"><div class="badge">Sale</div><img src="../images/kid/download (63).jpeg" alt="Kids Winter Collection"></div>
+                        <div class="body">
+                            <div class="category">Kids</div>
+                            <h5>Kids Winter Collection</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(51)</span></div>
+                            <div class="price">$29.99 <del>$44.99</del></div>
+                            <div class="size-options"><span class="label">Size:</span><button class="size-btn">2-3Y</button><button class="size-btn active">4-5Y</button><button class="size-btn">6-7Y</button><button class="size-btn">8-9Y</button></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- ===== INTER BANNER 3 ===== -->
+            <div class="inter-banner sale-banner reveal">
+                <div class="inter-text">
+                    <h4>Free Shipping on Orders $50+</h4>
+                    <p>Shop now and get your favorites delivered free!</p>
+                </div>
+                <div class="inter-icon"><i class="fa-solid fa-truck-fast"></i></div>
+            </div>
+
+            <!-- ===== ACCESSORIES SECTION (15 items) ===== -->
+            <div class="shop-section" id="accessories" data-category="accessories">
+                <h3 class="shop-section-title"><i class="fa-solid fa-gem" style="color:#f59e0b;margin-right:8px;"></i><span>Accessories</span> Collection</h3>
+                <div class="product-grid">
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><div class="badge">Sale</div><img src="../images/a/Buy Classic Luxury Branded Watches Rolex Rado Armani (1).jpeg" alt="Luxury Watch"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Luxury Classic Watch</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(91)</span></div>
+                            <div class="price">$129.99 <del>$189.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-2">
+                        <div class="img-wrap"><img src="../images/a/Modern Rimless Designer Sunglasses ✨.jpeg" alt="Sunglasses"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Rimless Sunglasses</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(34)</span></div>
+                            <div class="price">$34.99 <del>$54.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-3">
+                        <div class="img-wrap"><img src="../images/a/New York Yankees Classic Cream & Brown SnapBack.jpeg" alt="Yankees Cap"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>NY Yankees Snapback</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(67)</span></div>
+                            <div class="price">$24.99 <del>$39.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-4">
+                        <div class="img-wrap"><img src="../images/a/Premium Maroon Baseball Cap – Minimalist Cotton Adjustable Hat.jpeg" alt="Maroon Cap"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Premium Maroon Cap</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(28)</span></div>
+                            <div class="price">$19.99 <del>$34.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><img src="../images/a/Buy Classic Luxury Branded Watches Rolex Rado Armani.jpeg" alt="Watch Gold"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Gold Classic Watch</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(78)</span></div>
+                            <div class="price">$139.99 <del>$199.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-2">
+                        <div class="img-wrap"><img src="../images/a/Streetwear cap fashion.jpeg" alt="Streetwear Cap"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Streetwear Cap</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(43)</span></div>
+                            <div class="price">$22.99 <del>$36.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-3">
+                        <div class="img-wrap"><img src="../images/a/'47 New York Yankees Two-Tone Baseball Hat.jpeg" alt="Two-Tone Hat"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>NY Two-Tone Hat</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(55)</span></div>
+                            <div class="price">$27.99 <del>$42.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-4">
+                        <div class="img-wrap"><img src="../images/a/1 Pair Unisex Round Black Metal Glasses, Vintage Punk Street Fashion Eyewear Suitable For Street Photography, Travel, Party, Daily Outfit, Fishing, Camping For Summer Beach Vacation,Outdoor,TravelI discovered ama.jpeg" alt="Round Glasses"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Vintage Round Glasses</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(28)</span></div>
+                            <div class="price">$19.99 <del>$34.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><img src="../images/a/download (50).jpeg" alt="Classic Silver Watch"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Classic Silver Watch</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(72)</span></div>
+                            <div class="price">$99.99 <del>$149.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-2">
+                        <div class="img-wrap"><img src="../images/a/download (51).jpeg" alt="Designer Belt"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Designer Leather Belt</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(39)</span></div>
+                            <div class="price">$29.99 <del>$49.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-3">
+                        <div class="img-wrap"><div class="badge new">New</div><img src="../images/a/download (52).jpeg" alt="Premium Sunglasses"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Premium Sunglasses</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(63)</span></div>
+                            <div class="price">$44.99 <del>$69.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-4">
+                        <div class="img-wrap"><img src="../images/a/download (53).jpeg" alt="Vintage Pocket Watch"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Vintage Pocket Watch</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(25)</span></div>
+                            <div class="price">$59.99 <del>$89.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-1">
+                        <div class="img-wrap"><img src="../images/a/men's watch😘.jpeg" alt="Men's Premium Watch"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Men's Premium Watch</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(84)</span></div>
+                            <div class="price">$89.99 <del>$139.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-2">
+                        <div class="img-wrap"><img src="../images/a/Trendy square _G_ designed watch.jpeg" alt="Trendy Square Watch"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Trendy Square Watch</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-regular fa-star"></i><span>(29)</span></div>
+                            <div class="price">$59.99 <del>$89.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                    <div class="product-card reveal reveal-delay-3">
+                        <div class="img-wrap"><img src="../images/a/SHEIN.jpeg" alt="Fashion Accessory Set"></div>
+                        <div class="body">
+                            <div class="category">Accessories</div>
+                            <h5>Fashion Accessory Set</h5>
+                            <div class="rating"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><span>(46)</span></div>
+                            <div class="price">$24.99 <del>$39.99</del></div>
+                            <button class="add-cart"><span>Add to Cart</span></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="shop-more reveal">
+                <button>Load More Products</button>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="socials">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+        <p>&copy; 2026 Trend Wear. All rights reserved.</p>
+    </footer>
+
+    <!-- ===== ADD TO CART MODAL ===== -->
+    <div class="cart-modal-overlay" id="cartModal">
+        <div class="cart-modal">
+            <button class="cart-modal-close" id="cartModalClose">&times;</button>
+            <div class="cart-modal-body">
+                <div class="cart-modal-img">
+                    <img id="cartModalImg" src="" alt="Product">
+                </div>
+                <div class="cart-modal-info">
+                    <div class="cart-modal-category" id="cartModalCat">Women</div>
+                    <h3 id="cartModalName">Product Name</h3>
+                    <div class="cart-modal-price" id="cartModalPrice">$0.00</div>
+                    <div class="cart-modal-rating" id="cartModalRating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span>(0)</span>
+                    </div>
+                    <div class="cart-modal-options">
+                        <div class="cart-modal-sizes">
+                            <label>Size:</label>
+                            <div class="cart-modal-size-list" id="cartModalSizes"></div>
+                        </div>
+                        <div class="cart-modal-colors">
+                            <label>Color:</label>
+                            <div class="cart-modal-color-list" id="cartModalColors"></div>
+                        </div>
+                        <div class="cart-modal-qty">
+                            <label>Quantity:</label>
+                            <div class="cart-modal-qty-control">
+                                <button class="qty-btn" id="qtyMinus"><i class="fa-solid fa-minus"></i></button>
+                                <span class="qty-num" id="qtyNum">1</span>
+                                <button class="qty-btn" id="qtyPlus"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cart-modal-total">
+                        <span>Total:</span>
+                        <span id="cartModalTotal">$0.00</span>
+                    </div>
+                    <button class="cart-modal-buy" id="cartModalBuy">
+                        <i class="fa-solid fa-bag-shopping"></i> Buy Now
+                    </button>
+                    <button class="cart-modal-add" id="cartModalAdd">
+                        <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <div class="cart-toast" id="cartToast">
+        <i class="fa-solid fa-check-circle"></i>
+        <span>Added to cart!</span>
+    </div>
+
+    <script src="../js/splash.js"></script>
+    <script src="../js/shop.js?v=2"></script>
+</body>
+</html>

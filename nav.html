@@ -1,0 +1,752 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trend Wear - Premium Collection</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="stylesheet" href="css/nav.css?v=3">
+</head>
+<body>
+
+    <!-- ===== FLOATING ICONS ===== -->
+    <div class="floating-icons-global">
+        <i class="fa-solid fa-shirt float-icon fi-1"></i>
+        <i class="fa-solid fa-bag-shopping float-icon fi-2"></i>
+        <i class="fa-solid fa-shoe-prints float-icon fi-3"></i>
+        <i class="fa-solid fa-gem float-icon fi-4"></i>
+        <i class="fa-solid fa-crown float-icon fi-5"></i>
+        <i class="fa-solid fa-star float-icon fi-6"></i>
+        <i class="fa-solid fa-heart float-icon fi-7"></i>
+        <i class="fa-solid fa-wand-magic-sparkles float-icon fi-8"></i>
+        <i class="fa-solid fa-clock float-icon fi-9"></i>
+        <i class="fa-solid fa-hat-cowboy float-icon fi-10"></i>
+        <i class="fa-solid fa-sun float-icon fi-11"></i>
+        <i class="fa-solid fa-moon float-icon fi-12"></i>
+    </div>
+
+    <!-- ===== SPLASH ===== -->
+    <div class="page-loader" id="pageLoader"><div class="page-loader-spinner"></div></div>
+
+    <div class="splash hidden" id="splash">
+        <div class="splash-float-icons">
+            <i class="fa-solid fa-shirt splash-float sf-1"></i>
+            <i class="fa-solid fa-bag-shopping splash-float sf-2"></i>
+            <i class="fa-solid fa-gem splash-float sf-3"></i>
+            <i class="fa-solid fa-crown splash-float sf-4"></i>
+            <i class="fa-solid fa-star splash-float sf-5"></i>
+            <i class="fa-solid fa-heart splash-float sf-6"></i>
+            <i class="fa-solid fa-shoe-prints splash-float sf-7"></i>
+            <i class="fa-solid fa-wand-magic-sparkles splash-float sf-8"></i>
+        </div>
+        <img class="splash-logo" src="btasha.png" alt="Trend Wear Logo">
+        <h1 class="splash-title">Trend <span>Wear</span></h1>
+        <p class="splash-subtitle">Premium Collection</p>
+        <div class="splash-loader"></div>
+    </div>
+
+    <!-- ===== SALE POPUP ===== -->
+    <div class="sale-overlay" id="saleOverlay">
+        <div class="sale-popup">
+            <button class="popup-close" id="popupClose">&times;</button>
+            <div class="popup-icon"><i class="fa-solid fa-tags"></i></div>
+            <h2>Flash <span>Sale</span></h2>
+            <div class="discount">40% OFF</div>
+            <p>Use code below on your first order. Hurry, offer ends soon!</p>
+            <div class="code">TREND40</div>
+            <div class="timer-bar"><div class="fill"></div></div>
+            <button class="popup-btn" onclick="window.location.href='html/shop.html'">Shop the Sale</button>
+        </div>
+    </div>
+
+    <!-- ===== PROMO BANNER ===== -->
+    <div class="promo-banner">
+        <p><i class="fa-solid fa-star"></i> FREE SHIPPING ON ORDERS OVER $50 <i class="fa-solid fa-star"></i>  NEW ARRIVALS EVERY WEEK <i class="fa-solid fa-star"></i>  USE CODE TREND40 FOR 40% OFF <i class="fa-solid fa-star"></i>  FREE SHIPPING ON ORDERS OVER $50</p>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="nav">
+        <a href="nav.html"><img src="btasha.png" class="logo" alt="Trend Wear"></a>
+
+        <ul class="navbar-nav" id="navbar-nav">
+            <li class="nav-item active"><a href="nav.html">HOME</a></li>
+            <li class="nav-item"><a href="html/shop.html">SHOP</a></li>
+            <li class="nav-item"><a href="html/blog.html">BLOG</a></li>
+            <li class="nav-item"><a href="html/about.html">ABOUT</a></li>
+            <li class="nav-item"><a href="html/contact.html">CONTACT</a></li>
+        </ul>
+
+        <div style="display:flex;align-items:center;">
+            <ul class="icons">
+                <li class="icon-item"><a href="html/login.html"><i class="fa-regular fa-user"></i></a></li>
+                <li class="icon-item cart-icon-wrap"><a href="html/cart.html"><i class="fa-solid fa-bag-shopping"></i></a><span class="cart-badge" id="cartBadge">0</span></li>
+            </ul>
+            <button class="menu-btn" id="menu-btn"><i class="fa-solid fa-bars"></i></button>
+        </div>
+    </nav>
+
+    <!-- ===== PREMIUM HERO CAROUSEL ===== -->
+    <section class="hero-banner" id="heroBanner">
+        <div class="hero-float-icons">
+            <i class="fa-solid fa-shirt hero-fi hfi-1"></i>
+            <i class="fa-solid fa-shoe-prints hero-fi hfi-2"></i>
+            <i class="fa-solid fa-bag-shopping hero-fi hfi-3"></i>
+            <i class="fa-solid fa-gem hero-fi hfi-4"></i>
+            <i class="fa-solid fa-crown hero-fi hfi-5"></i>
+            <i class="fa-solid fa-star hero-fi hfi-6"></i>
+            <i class="fa-solid fa-heart hero-fi hfi-7"></i>
+            <i class="fa-solid fa-hat-cowboy hero-fi hfi-8"></i>
+        </div>
+        <div class="hero-banner-track" id="heroTrack">
+
+            <!-- SLIDE 1 — DOUBLE IMAGE -->
+            <div class="hero-banner-slide active">
+                <div class="hero-banner-inner">
+                    <div class="hero-banner-left">
+                        <span class="hero-banner-tag">Summer 2026</span>
+                        <h1 class="hero-banner-title">THE ART<br>OF STYLE</h1>
+                        <p class="hero-banner-sub">Effortless Fashion, Redefined</p>
+                        <a href="html/shop.html" class="hero-banner-btn"><span>SHOP THE COLLECTION <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                    <div class="hero-banner-right">
+                        <div class="hero-model hero-model-male">
+                            <img src="images/carousel/men.png" alt="Male Model">
+                        </div>
+                        <div class="hero-model hero-model-female">
+                            <img src="images/carousel/women (1).png" alt="Female Model">
+                        </div>
+                    </div>
+                    <div class="hero-discount-badge">
+                        <span class="hero-discount-text">UP TO<br>50%<br>OFF</span>
+                    </div>
+                    <div class="hero-deco-line hero-deco-1"></div>
+                    <div class="hero-deco-line hero-deco-2"></div>
+                </div>
+            </div>
+
+            <!-- SLIDE 2 — SINGLE IMAGE -->
+            <div class="hero-banner-slide">
+                <div class="hero-banner-inner">
+                    <div class="hero-banner-left">
+                        <span class="hero-banner-tag">Streetwear</span>
+                        <h1 class="hero-banner-title">URBAN<br>SOPHISTICATION</h1>
+                        <p class="hero-banner-sub">Where Bold Meets Refinement</p>
+                        <a href="html/shop.html" class="hero-banner-btn"><span>EXPLORE NOW <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                    <div class="hero-banner-right hero-single-model">
+                        <div class="hero-model hero-model-single">
+                            <img src="images/carousel/download__43_-removebg-preview.png" alt="Street Style">
+                        </div>
+                    </div>
+                    <div class="hero-discount-badge badge-green">
+                        <span class="hero-discount-text">NEW<br>ARRIVALS<br>NEW</span>
+                    </div>
+                    <div class="hero-deco-line hero-deco-1"></div>
+                    <div class="hero-deco-line hero-deco-2"></div>
+                </div>
+            </div>
+
+            <!-- SLIDE 3 — DOUBLE IMAGE -->
+            <div class="hero-banner-slide">
+                <div class="hero-banner-inner">
+                    <div class="hero-banner-left">
+                        <span class="hero-banner-tag">Exclusive Edit</span>
+                        <h1 class="hero-banner-title">CURATED<br>LUXURY</h1>
+                        <p class="hero-banner-sub">Premium Pieces, Limited Runs</p>
+                        <a href="html/shop.html" class="hero-banner-btn"><span>SHOP LUXE <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                    <div class="hero-banner-right">
+                        <div class="hero-model hero-model-male">
+                            <img src="images/carousel/men_stylish_dresses-removebg-preview.png" alt="Premium Male">
+                        </div>
+                        <div class="hero-model hero-model-female">
+                            <img src="images/carousel/h-ng-nguy-n-DUx4Da4Se1E-unsplash-removebg-preview.png" alt="Premium Female">
+                        </div>
+                    </div>
+                    <div class="hero-discount-badge badge-purple">
+                        <span class="hero-discount-text">UPTO<br>40%<br>OFF</span>
+                    </div>
+                    <div class="hero-deco-line hero-deco-1"></div>
+                    <div class="hero-deco-line hero-deco-2"></div>
+                </div>
+            </div>
+
+            <!-- SLIDE 4 — SINGLE IMAGE -->
+            <div class="hero-banner-slide">
+                <div class="hero-banner-inner">
+                    <div class="hero-banner-left">
+                        <span class="hero-banner-tag">Womens</span>
+                        <h1 class="hero-banner-title">BOLD<br>CONFIDENCE</h1>
+                        <p class="hero-banner-sub">Wear Your Story with Pride</p>
+                        <a href="html/shop.html" class="hero-banner-btn"><span>SHOP MENSWEAR <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                    <div class="hero-banner-right hero-single-model">
+                        <div class="hero-model hero-model-single">
+                            <img src="images/carousel/download__44_-removebg-preview.png" alt="Mens Fashion">
+                        </div>
+                    </div>
+                    <div class="hero-discount-badge badge-dark">
+                        <span class="hero-discount-text">FREE<br>SHIP<br>$50+</span>
+                    </div>
+                    <div class="hero-deco-line hero-deco-1"></div>
+                    <div class="hero-deco-line hero-deco-2"></div>
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Arrows -->
+        <button class="hero-banner-arrow hero-banner-prev" id="heroPrev"><i class="fa-solid fa-chevron-left"></i></button>
+        <button class="hero-banner-arrow hero-banner-next" id="heroNext"><i class="fa-solid fa-chevron-right"></i></button>
+
+        <!-- Dots -->
+        <div class="hero-banner-dots" id="heroDots">
+            <button class="h-dot active" data-index="0"></button>
+            <button class="h-dot" data-index="1"></button>
+            <button class="h-dot" data-index="2"></button>
+            <button class="h-dot" data-index="3"></button>
+        </div>
+
+        <!-- Progress Bar -->
+        <div class="hero-banner-progress">
+            <div class="hero-banner-progress-fill" id="heroProgress"></div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURES STRIP ===== -->
+    <div class="features-strip">
+        <div class="container">
+            <div class="strip-grid">
+                <div class="strip-item"><i class="fa-solid fa-truck-fast"></i><h6>Free Shipping</h6><p>On orders over $50</p></div>
+                <div class="strip-item"><i class="fa-solid fa-rotate-left"></i><h6>Easy Returns</h6><p>30-day return policy</p></div>
+                <div class="strip-item"><i class="fa-solid fa-lock"></i><h6>Secure Payment</h6><p>100% secure checkout</p></div>
+                <div class="strip-item"><i class="fa-solid fa-headset"></i><h6>24/7 Support</h6><p>Dedicated assistance</p></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== SUMMER CODE BANNER ===== -->
+    <div class="summer-code-banner reveal">
+        <div class="container">
+            <div class="summer-code-inner">
+                <div class="summer-code-left">
+                    <i class="fa-solid fa-sun summer-sun-icon"></i>
+                    <div>
+                        <h3>Summer Sale — 30% Off!</h3>
+                        <p>Copy this code and apply at checkout</p>
+                    </div>
+                </div>
+                <div class="summer-code-right">
+                    <span class="summer-code-text" id="summerCodeText">SUMMER30</span>
+                    <button class="summer-code-copy" id="summerCodeCopy" title="Copy code"><i class="fa-solid fa-copy"></i></button>
+                    <span class="summer-copied-msg" id="summerCopiedMsg">Copied!</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== PROMO CATEGORY QUICK LINKS ===== -->
+    <section class="promo-mini-grid container reveal" style="margin:0 auto;">
+        <a href="html/shop.html" class="promo-mini-card">
+            <div class="promo-mini-icon"><i class="fa-solid fa-shirt"></i></div>
+            <h6>T-Shirts</h6>
+            <p>Casual & Premium</p>
+            <span class="promo-mini-count">24 Styles</span>
+        </a>
+        <a href="html/shop.html" class="promo-mini-card">
+            <div class="promo-mini-icon"><i class="fa-solid fa-shoe-prints"></i></div>
+            <h6>Footwear</h6>
+            <p>Sneakers & Boots</p>
+            <span class="promo-mini-count">18 Styles</span>
+        </a>
+        <a href="html/shop.html" class="promo-mini-card">
+            <div class="promo-mini-icon"><i class="fa-solid fa-clock"></i></div>
+            <h6>Watches</h6>
+            <p>Luxury & Casual</p>
+            <span class="promo-mini-count">12 Styles</span>
+        </a>
+        <a href="html/shop.html" class="promo-mini-card">
+            <div class="promo-mini-icon"><i class="fa-solid fa-hat-cowboy"></i></div>
+            <h6>Accessories</h6>
+            <p>Hats, Caps & More</p>
+            <span class="promo-mini-count">15 Styles</span>
+        </a>
+    </section>
+
+    <!-- ===== LUXURY COLLECTION CARDS ===== -->
+    <section class="luxury-collection">
+        <div class="luxury-float-icons">
+            <i class="fa-solid fa-shirt luxury-float-icon lfi-1"></i>
+            <i class="fa-solid fa-wand-magic-sparkles luxury-float-icon lfi-2"></i>
+            <i class="fa-solid fa-gem luxury-float-icon lfi-3"></i>
+            <i class="fa-solid fa-crown luxury-float-icon lfi-4"></i>
+            <i class="fa-solid fa-bag-shopping luxury-float-icon lfi-5"></i>
+            <i class="fa-solid fa-star luxury-float-icon lfi-6"></i>
+            <i class="fa-solid fa-heart luxury-float-icon lfi-7"></i>
+            <i class="fa-solid fawatch luxury-float-icon lfi-8"></i>
+        </div>
+        <div class="container">
+            <div class="luxury-collection-header reveal">
+                <span class="luxury-collection-tag">Curated for You</span>
+                <h2>Explore Our <span>Collections</span></h2>
+                <p>Premium selections crafted for the modern trendsetter</p>
+            </div>
+            <div class="luxury-collection-grid">
+
+                <!-- Card 1 — Women -->
+                <a href="html/shop.html#women" class="luxury-card luxury-card-cream reveal reveal-delay-1">
+                    <div class="luxury-card-body">
+                        <span class="luxury-card-label">New Arrivals</span>
+                        <h3>Women's Fashion</h3>
+                        <p>Soft florals, elegant silhouettes & timeless femininity — curated for every occasion.</p>
+                        <div class="luxury-card-cta"><span>Shop Women <i class="fa-solid fa-arrow-right"></i></span></div>
+                    </div>
+                    <div class="luxury-card-img">
+                        <img src="images/women/Blush Pink Tulip Floral Dress 🌷✨.jpeg" alt="Women's Fashion">
+                    </div>
+                </a>
+
+                <!-- Card 2 — Men -->
+                <a href="html/shop.html#men" class="luxury-card luxury-card-blue reveal reveal-delay-2">
+                    <div class="luxury-card-body">
+                        <span class="luxury-card-label">Trending Now</span>
+                        <h3>Men's Clothing</h3>
+                        <p>Sharp cuts, premium fabrics & urban edge — built for the modern gentleman.</p>
+                        <div class="luxury-card-cta"><span>Shop Men <i class="fa-solid fa-arrow-right"></i></span></div>
+                    </div>
+                    <div class="luxury-card-img">
+                        <img src="images/men/Street smart vibes 🖤 _ casual men outfit inspo _ minimal aesthetic look _ summer street style ☀️ _.jpeg" alt="Men's Clothing">
+                    </div>
+                </a>
+
+                <!-- Card 3 — Kids -->
+                <a href="html/shop.html#kids" class="luxury-card luxury-card-purple reveal reveal-delay-3">
+                    <div class="luxury-card-body">
+                        <span class="luxury-card-label">Just In</span>
+                        <h3>Kids' Collection</h3>
+                        <p>Playful styles, cozy fabrics &adorable outfits for your little trendsetters.</p>
+                        <div class="luxury-card-cta"><span>Shop Kids <i class="fa-solid fa-arrow-right"></i></span></div>
+                    </div>
+                    <div class="luxury-card-img">
+                        <img src="images/kid/Little Gentleman Summer Style 🕶️.jpeg" alt="Kids Collection">
+                    </div>
+                </a>
+
+                <!-- Card 4 — Accessories -->
+                <a href="html/shop.html#accessories" class="luxury-card luxury-card-peach reveal reveal-delay-4">
+                    <div class="luxury-card-body">
+                        <span class="luxury-card-label">Up to 40% Off</span>
+                        <h3>Accessories Sale</h3>
+                        <p>Watches, shades & statement pieces — elevate every detail of your look.</p>
+                        <div class="luxury-card-cta"><span>Shop Accessories <i class="fa-solid fa-arrow-right"></i></span></div>
+                    </div>
+                    <div class="luxury-card-img">
+                        <img src="images/a/download (50).jpeg" alt="Accessories Sale">
+                    </div>
+                </a>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FEATURED PRODUCTS ===== -->
+    <section class="featured">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2><i class="fa-solid fa-fire" style="color:var(--accent);margin-right:10px;"></i>Featured <span>Products</span></h2>
+                <p>Our best-selling picks handpicked for you</p>
+            </div>
+            <div class="product-grid">
+                <div class="product-card reveal reveal-delay-1">
+                    <div class="img-wrap">
+                        <div class="badge new">New</div>
+                        <img src="images/men/download (43).jpeg" alt="Classic Urban Shirt">
+                    </div>
+                    <div class="body">
+                        <div class="category">Men</div>
+                        <h5>Classic Urban Shirt</h5>
+                        <p class="card-short-desc">Timeless style for every occasion</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+
+                <div class="product-card reveal reveal-delay-2">
+                    <div class="img-wrap">
+                        <div class="badge">Sale</div>
+                        <img src="images/women/download (46).jpeg" alt="Floral Summer Dress">
+                    </div>
+                    <div class="body">
+                        <div class="category">Women</div>
+                        <h5>Floral Summer Dress</h5>
+                        <p class="card-short-desc">Bloom in beauty this season</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+
+                <div class="product-card reveal reveal-delay-3">
+                    <div class="img-wrap">
+                        <div class="badge new">New</div>
+                        <img src="images/kid/download (60).jpeg" alt="Casual Hoodie Set">
+                    </div>
+                    <div class="body">
+                        <div class="category">Kids</div>
+                        <h5>Casual Tee & Shorts Set</h5>
+                        <p class="card-short-desc">Comfy play-ready outfit</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+
+                <div class="product-card reveal reveal-delay-4">
+                    <div class="img-wrap">
+                        <img src="images/a/download (50).jpeg" alt="Premium Watch">
+                    </div>
+                    <div class="body">
+                        <div class="category">Accessories</div>
+                        <h5>Luxury Classic Watch</h5>
+                        <p class="card-short-desc">Elegance on your wrist</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WOMEN COLLECTION ===== -->
+    <section class="category-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2><i class="fa-solid fa-person-dress" style="color:var(--accent);margin-right:10px;"></i>Women's <span>Collection</span></h2>
+                <a href="html/shop.html">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="product-grid">
+                <div class="product-card reveal reveal-delay-1">
+                    <div class="img-wrap">
+                        <div class="badge">Sale</div>
+                        <img src="images/women/Blush Pink Tulip Floral Dress 🌷✨.jpeg" alt="Blush Pink Floral Dress">
+                    </div>
+                    <div class="body">
+                        <div class="category">Women</div>
+                        <h5>Blush Pink Floral Dress</h5>
+                        <p class="card-short-desc">Soft pink romance in every stitch</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+                <div class="product-card reveal reveal-delay-2">
+                    <div class="img-wrap">
+                        <img src="images/women/Elegant Black Floral Midi Dress with Long Sleeves & Tie Waist – Timeless Feminine Style.jpeg" alt="Black Midi Dress">
+                    </div>
+                    <div class="body">
+                        <div class="category">Women</div>
+                        <h5>Elegant Black Midi Dress</h5>
+                        <p class="card-short-desc">Classic black never goes out</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+                <div class="product-card reveal reveal-delay-3">
+                    <div class="img-wrap">
+                        <img src="images/women/Chocolate Brown Turtleneck & Floral Maxi Skirt _ Aesthetic Modest Outfit ✨🍂.jpeg" alt="Chocolate Brown Set">
+                    </div>
+                    <div class="body">
+                        <div class="category">Women</div>
+                        <h5>Chocolate Brown Outfit</h5>
+                        <p class="card-short-desc">Earthy tones, cozy vibes</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+                <div class="product-card reveal reveal-delay-4">
+                    <div class="img-wrap">
+                        <img src="images/women/INAWLY Women's Casual Cartoon Bear Print Round Neck Short Sleeve T-Shirt.jpeg" alt="Bear Print T-Shirt">
+                    </div>
+                    <div class="body">
+                        <div class="category">Women</div>
+                        <h5>Cartoon Bear Print Tee</h5>
+                        <p class="card-short-desc">Cute & casual everyday wear</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WOMEN DIVIDER ===== -->
+    <div class="section-divider women-divider reveal">
+        <div class="divider-icons"><i class="fa-solid fa-person-dress"></i><i class="fa-solid fa-heart"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-person-dress"></i><i class="fa-solid fa-heart"></i></div>
+        <h3>Step into <span>Elegance</span></h3>
+        <p>Discover dresses that define your style</p>
+    </div>
+
+    <!-- ===== MEN COLLECTION ===== -->
+    <section class="category-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2><i class="fa-solid fa-vest" style="color:#3b82f6;margin-right:10px;"></i>Men's <span>Collection</span></h2>
+                <a href="html/shop.html">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="product-grid">
+                <div class="product-card reveal reveal-delay-1">
+                    <div class="img-wrap">
+                        <div class="badge new">New</div>
+                        <img src="images/men/Street smart vibes 🖤 _ casual men outfit inspo _ minimal aesthetic look _ summer street style ☀️ _.jpeg" alt="Street Smart Outfit">
+                    </div>
+                    <div class="body">
+                        <div class="category">Men</div>
+                        <h5>Street Smart Outfit</h5>
+                        <p class="card-short-desc">Urban edge, effortless cool</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+                <div class="product-card reveal reveal-delay-2">
+                    <div class="img-wrap">
+                        <img src="images/men/Stylish Men's Purple Casual Shirt – Trendy Fashion Look for Men mens purple shirt, casual shirt.jpeg" alt="Purple Shirt">
+                    </div>
+                    <div class="body">
+                        <div class="category">Men</div>
+                        <h5>Purple Casual Shirt</h5>
+                        <p class="card-short-desc">Bold color, bold statement</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+                <div class="product-card reveal reveal-delay-3">
+                    <div class="img-wrap">
+                        <img src="images/men/Koszulka męska z bawełny – Nico - Lila _ 3XL.jpeg" alt="Men Cotton Tee">
+                    </div>
+                    <div class="body">
+                        <div class="category">Men</div>
+                        <h5>Cotton Casual Tee</h5>
+                        <p class="card-short-desc">Soft cotton, everyday essential</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+                <div class="product-card reveal reveal-delay-4">
+                    <div class="img-wrap">
+                        <img src="images/men/SZ Lifestyles™ _ No Limits__.jpeg" alt="Lifestyle Tee">
+                    </div>
+                    <div class="body">
+                        <div class="category">Men</div>
+                        <h5>SZ Lifestyle Tee</h5>
+                        <p class="card-short-desc">No limits, just style</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== MEN DIVIDER ===== -->
+    <div class="section-divider men-divider reveal">
+        <div class="divider-icons"><i class="fa-solid fa-vest"></i><i class="fa-solid fa-shoe-prints"></i><i class="fa-solid fa-hat-cowboy"></i><i class="fa-solid fa-vest"></i><i class="fa-solid fa-shoe-prints"></i></div>
+        <h3>Look <span>Sharp</span>, Feel Bold</h3>
+        <p>Premium menswear for every occasion</p>
+    </div>
+
+    <!-- ===== KIDS COLLECTION ===== -->
+    <section class="category-section">
+        <div class="container">
+            <div class="section-header reveal">
+                <h2><i class="fa-solid fa-child-reaching" style="color:#a855f7;margin-right:10px;"></i>Kids' <span>Collection</span></h2>
+                <a href="html/shop.html">View All <i class="fa-solid fa-arrow-right"></i></a>
+            </div>
+            <div class="product-grid">
+                <div class="product-card reveal reveal-delay-1">
+                    <div class="img-wrap">
+                        <div class="badge new">New</div>
+                        <img src="images/kid/Little Gentleman Summer Style 🕶️.jpeg" alt="Little Gentleman">
+                    </div>
+                    <div class="body">
+                        <div class="category">Kids</div>
+                        <h5>Little Gentleman Set</h5>
+                        <p class="card-short-desc">Tiny but oh so stylish</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+                <div class="product-card reveal reveal-delay-2">
+                    <div class="img-wrap">
+                        <img src="images/kid/$4_05 SHEIN Baby & Toddler Boys' Casual Logo Tee & Shorts Set.jpeg" alt="Toddler Set">
+                    </div>
+                    <div class="body">
+                        <div class="category">Kids</div>
+                        <h5>Casual Logo Tee Set</h5>
+                        <p class="card-short-desc">Play hard, look cute</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+                <div class="product-card reveal reveal-delay-3">
+                    <div class="img-wrap">
+                        <img src="images/kid/download (61).jpeg" alt="Kids Collection">
+                    </div>
+                    <div class="body">
+                        <div class="category">Kids</div>
+                        <h5>SHEIN Kids Collection</h5>
+                        <p class="card-short-desc">Fun colors for little ones</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+                <div class="product-card reveal reveal-delay-4">
+                    <div class="img-wrap">
+                        <img src="images/kid/summer design.jpeg" alt="Summer Kids">
+                    </div>
+                    <div class="body">
+                        <div class="category">Kids</div>
+                        <h5>Summer Design Outfit</h5>
+                        <p class="card-short-desc">Sunny days, happy vibes</p>
+                        <a href="html/shop.html" class="view-more-btn"><span>View More <i class="fa-solid fa-arrow-right"></i></span></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== TRUST BADGES ===== -->
+    <div class="trust-bar reveal">
+        <div class="container">
+            <div class="trust-grid">
+                <div class="trust-item"><div class="icon"><i class="fa-solid fa-medal"></i></div><h6>Premium Quality</h6><p>Carefully curated materials</p></div>
+                <div class="trust-item"><div class="icon"><i class="fa-solid fa-leaf"></i></div><h6>Eco Friendly</h6><p>Sustainable packaging</p></div>
+                <div class="trust-item"><div class="icon"><i class="fa-solid fa-tag"></i></div><h6>Best Prices</h6><p>Price match guarantee</p></div>
+                <div class="trust-item"><div class="icon"><i class="fa-solid fa-heart"></i></div><h6>Loved by Many</h6><p>50K+ happy customers</p></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== TESTIMONIALS ===== -->
+    <section class="testimonials">
+        <div class="container">
+            <div class="section-title reveal">
+                <h2>What Our <span>Customers Say</span></h2>
+                <p>Real reviews from real people</p>
+            </div>
+            <div class="testimonial-grid">
+                <div class="testimonial-card reveal reveal-delay-1">
+                    <div class="quote"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"Absolutely love my new jacket! The quality is incredible and shipping was faster than expected."</p>
+                    <div class="author">
+                        <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                        <div><h6>Sarah M.</h6><span>Verified Buyer</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-2">
+                    <div class="quote"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"Trend Wear is my go-to for fashion. Great styles, fair prices, and the customer service is top-notch."</p>
+                    <div class="author">
+                        <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                        <div><h6>James K.</h6><span>Verified Buyer</span></div>
+                    </div>
+                </div>
+                <div class="testimonial-card reveal reveal-delay-3">
+                    <div class="quote"><i class="fa-solid fa-quote-left"></i></div>
+                    <p>"The fabric quality surprised me — it's better than the pictures! I'm a customer for life."</p>
+                    <div class="author">
+                        <div class="avatar"><i class="fa-solid fa-user"></i></div>
+                        <div><h6>Emily R.</h6><span>Verified Buyer</span></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== ABOUT / BRAND SECTION ===== -->
+    <section class="about-section">
+        <div class="container">
+            <div class="about-grid">
+                <div class="about-img reveal">
+                    <i class="fa-solid fa-tshirt"></i>
+                </div>
+                <div class="about-text reveal reveal-delay-2">
+                    <h2>Why <span>Trend Wear?</span></h2>
+                    <p>We believe fashion is a form of expression. Every piece in our collection is curated with care, quality, and the modern trendsetter in mind.</p>
+                    <div class="features">
+                        <div class="feat"><i class="fa-solid fa-check-circle"></i> Premium Quality</div>
+                        <div class="feat"><i class="fa-solid fa-check-circle"></i> Free Shipping</div>
+                        <div class="feat"><i class="fa-solid fa-check-circle"></i> 30-Day Returns</div>
+                        <div class="feat"><i class="fa-solid fa-check-circle"></i> 24/7 Support</div>
+                    </div>
+                    <br>
+                    <a href="html/about.html" class="btn-primary-custom" style="display:inline-block;">Learn More</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== NEWSLETTER ===== -->
+    <section class="newsletter">
+        <div class="container reveal">
+            <h2>Stay <span style="color:var(--accent);">Inspired</span></h2>
+            <p>Subscribe for exclusive deals, new arrivals & style tips</p>
+            <div class="input-group">
+                <input type="email" placeholder="Your email address">
+                <button>Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer>
+        <div class="socials">
+            <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-twitter"></i></a>
+            <a href="#"><i class="fa-brands fa-pinterest-p"></i></a>
+        </div>
+        <p>&copy; 2026 Trend Wear. All rights reserved.</p>
+    </footer>
+
+    <!-- ===== ADD TO CART MODAL ===== -->
+    <div class="cart-modal-overlay" id="cartModal">
+        <div class="cart-modal">
+            <button class="cart-modal-close" id="cartModalClose">&times;</button>
+            <div class="cart-modal-body">
+                <div class="cart-modal-img">
+                    <img id="cartModalImg" src="" alt="Product">
+                </div>
+                <div class="cart-modal-info">
+                    <div class="cart-modal-category" id="cartModalCat">Women</div>
+                    <h3 id="cartModalName">Product Name</h3>
+                    <div class="cart-modal-price" id="cartModalPrice">$0.00</div>
+                    <div class="cart-modal-rating" id="cartModalRating">
+                        <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
+                        <span>(0)</span>
+                    </div>
+                    <div class="cart-modal-options">
+                        <div class="cart-modal-sizes">
+                            <label>Size:</label>
+                            <div class="cart-modal-size-list" id="cartModalSizes"></div>
+                        </div>
+                        <div class="cart-modal-colors">
+                            <label>Color:</label>
+                            <div class="cart-modal-color-list" id="cartModalColors"></div>
+                        </div>
+                        <div class="cart-modal-qty">
+                            <label>Quantity:</label>
+                            <div class="cart-modal-qty-control">
+                                <button class="qty-btn" id="qtyMinus"><i class="fa-solid fa-minus"></i></button>
+                                <span class="qty-num" id="qtyNum">1</span>
+                                <button class="qty-btn" id="qtyPlus"><i class="fa-solid fa-plus"></i></button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="cart-modal-total">
+                        <span>Total:</span>
+                        <span id="cartModalTotal">$0.00</span>
+                    </div>
+                    <button class="cart-modal-buy" id="cartModalBuy">
+                        <i class="fa-solid fa-bag-shopping"></i> Buy Now
+                    </button>
+                    <button class="cart-modal-add" id="cartModalAdd">
+                        <i class="fa-solid fa-cart-plus"></i> Add to Cart
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ===== CART NOTIFICATION ===== -->
+    <div class="cart-toast" id="cartToast">
+        <i class="fa-solid fa-check-circle"></i>
+        <span>Added to cart!</span>
+    </div>
+
+    <script src="js/splash.js"></script>
+    <script src="js/nav.js?v=2"></script>
+</body>
+</html>
